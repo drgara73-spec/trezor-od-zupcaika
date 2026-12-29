@@ -42,3 +42,4 @@ Rezultat je `dist/main` na Linuxu, odnosno `dist/main.exe` na Windowsu. Svi fajl
 - `map_view.py` - raspored soba, crtanje mape i inventara
 - `map_launcher.py` - pokretanje i pozicioniranje prozora
 - `map_window.py` - prikaz mape i inventara u zasebnom prozoru
+# shadows-of-the-underworld
